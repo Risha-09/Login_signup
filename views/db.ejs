@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DB</title>
+    <style>
+        th,td{
+            border:1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <form>
+          <table>
+        <tr>
+            <th>USERNAME</th>
+            <th>PASSWORD</th>
+        </tr>
+            <%for(users of result){%>
+                <tr>
+                   <td><%=users.username%></td>
+                   <td><%=users.password%></td>
+                </tr>
+                <%}%>
+    </table>
+
+    </form>
+</body>
+</html>
